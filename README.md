@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#201](https://github.com/shipfastlabs/pun/issues/201) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-2. 🔒 Closed issue [#197](https://github.com/shipfastlabs/pun/issues/197) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-3. 🔒 Closed issue [#196](https://github.com/shipfastlabs/pun/issues/196) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-4. 🔒 Closed issue [#198](https://github.com/shipfastlabs/pun/issues/198) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-5. 🔒 Closed issue [#202](https://github.com/shipfastlabs/pun/issues/202) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+1. 💪 Opened PR [#424](https://github.com/laravel/mcp/pull/424) in [laravel/mcp](https://github.com/laravel/mcp)
+2. 🗣 Commented on [#215](https://github.com/shipfastlabs/pun/pull/215#issuecomment-7260435444) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+3. 🗣 Commented on [#213](https://github.com/shipfastlabs/pun/pull/213#issuecomment-7260435017) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+4. 🎉 Merged PR [#215](https://github.com/shipfastlabs/pun/pull/215) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+5. 🎉 Merged PR [#213](https://github.com/shipfastlabs/pun/pull/213) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
 <!--END_SECTION:activity-->
