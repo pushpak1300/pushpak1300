@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#148](https://github.com/shipfastlabs/pun/issues/148) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-2. 🔒 Closed issue [#94](https://github.com/shipfastlabs/pun/issues/94) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-3. 🔒 Closed issue [#194](https://github.com/shipfastlabs/pun/issues/194) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-4. 🔒 Closed issue [#112](https://github.com/shipfastlabs/pun/issues/112) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-5. 🔒 Closed issue [#99](https://github.com/shipfastlabs/pun/issues/99) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+1. 🔒 Closed issue [#201](https://github.com/shipfastlabs/pun/issues/201) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+2. 🔒 Closed issue [#197](https://github.com/shipfastlabs/pun/issues/197) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+3. 🔒 Closed issue [#196](https://github.com/shipfastlabs/pun/issues/196) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+4. 🔒 Closed issue [#198](https://github.com/shipfastlabs/pun/issues/198) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+5. 🔒 Closed issue [#202](https://github.com/shipfastlabs/pun/issues/202) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
 <!--END_SECTION:activity-->
