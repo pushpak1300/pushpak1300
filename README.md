@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1257](https://github.com/laravel/ai/pull/1257) in [laravel/ai](https://github.com/laravel/ai)
-2. 💪 Opened PR [#432](https://github.com/laravel/mcp/pull/432) in [laravel/mcp](https://github.com/laravel/mcp)
-3. 🚀 Published release [v2.11.1](https://github.com/laravel/boost/releases/tag/v2.11.1) in [laravel/boost](https://github.com/laravel/boost)
-4. 🎉 Merged PR [#1111](https://github.com/laravel/boost/pull/1111) in [laravel/boost](https://github.com/laravel/boost)
-5. 💪 Opened PR [#1111](https://github.com/laravel/boost/pull/1111) in [laravel/boost](https://github.com/laravel/boost)
+1. 💪 Opened PR [#257](https://github.com/laravel/maestro/pull/257) in [laravel/maestro](https://github.com/laravel/maestro)
+2. ❌ Closed PR [#5](https://github.com/shipfastlabs/grant/pull/5) in [shipfastlabs/grant](https://github.com/shipfastlabs/grant)
+3. ℹ️ Assigned PR [#5](https://github.com/shipfastlabs/grant/pull/5) in [shipfastlabs/grant](https://github.com/shipfastlabs/grant)
+4. 💪 Opened PR [#5](https://github.com/shipfastlabs/grant/pull/5) in [shipfastlabs/grant](https://github.com/shipfastlabs/grant)
+5. 🗣 Commented on [#275](https://github.com/shipfastlabs/pun/pull/275#issuecomment-7343356842) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
 <!--END_SECTION:activity-->
