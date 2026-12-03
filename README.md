@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#257](https://github.com/laravel/maestro/pull/257) in [laravel/maestro](https://github.com/laravel/maestro)
-2. ❌ Closed PR [#5](https://github.com/shipfastlabs/grant/pull/5) in [shipfastlabs/grant](https://github.com/shipfastlabs/grant)
-3. ℹ️ Assigned PR [#5](https://github.com/shipfastlabs/grant/pull/5) in [shipfastlabs/grant](https://github.com/shipfastlabs/grant)
-4. 💪 Opened PR [#5](https://github.com/shipfastlabs/grant/pull/5) in [shipfastlabs/grant](https://github.com/shipfastlabs/grant)
-5. 🗣 Commented on [#275](https://github.com/shipfastlabs/pun/pull/275#issuecomment-7343356842) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+1. 🗣 Commented on [#286](https://github.com/shipfastlabs/pun/issues/286#issuecomment-7380008093) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+2. 💪 Opened PR [#6897](https://github.com/laravel/laravel/pull/6897) in [laravel/laravel](https://github.com/laravel/laravel)
+3. 💪 Opened PR [#551](https://github.com/laravel/pulse/pull/551) in [laravel/pulse](https://github.com/laravel/pulse)
+4. 🔒 Closed issue [#283](https://github.com/shipfastlabs/pun/issues/283) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+5. 🔒 Closed issue [#282](https://github.com/shipfastlabs/pun/issues/282) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
 <!--END_SECTION:activity-->
