@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#1588](https://github.com/laravel/valet/issues/1588) in [laravel/valet](https://github.com/laravel/valet)
-2. 🗣 Commented on [#1588](https://github.com/laravel/valet/issues/1588#issuecomment-7404343625) in [laravel/valet](https://github.com/laravel/valet)
-3. 🚀 Published release [v4.15.0](https://github.com/laravel/valet/releases/tag/v4.15.0) in [laravel/valet](https://github.com/laravel/valet)
-4. 💪 Opened PR [#258](https://github.com/laravel/maestro/pull/258) in [laravel/maestro](https://github.com/laravel/maestro)
-5. 💪 Opened PR [#723](https://github.com/laravel/fortify/pull/723) in [laravel/fortify](https://github.com/laravel/fortify)
+1. 🗣 Commented on [#288](https://github.com/shipfastlabs/pun/pull/288#issuecomment-7418523483) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+2. 🎉 Merged PR [#288](https://github.com/shipfastlabs/pun/pull/288) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+3. 🎉 Merged PR [#289](https://github.com/shipfastlabs/pun/pull/289) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+4. 🔒 Closed issue [#284](https://github.com/shipfastlabs/pun/issues/284) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+5. ❌ Closed PR [#258](https://github.com/laravel/maestro/pull/258) in [laravel/maestro](https://github.com/laravel/maestro)
 <!--END_SECTION:activity-->
