@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#286](https://github.com/shipfastlabs/pun/issues/286#issuecomment-7380008093) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-2. 💪 Opened PR [#6897](https://github.com/laravel/laravel/pull/6897) in [laravel/laravel](https://github.com/laravel/laravel)
-3. 💪 Opened PR [#551](https://github.com/laravel/pulse/pull/551) in [laravel/pulse](https://github.com/laravel/pulse)
-4. 🔒 Closed issue [#283](https://github.com/shipfastlabs/pun/issues/283) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-5. 🔒 Closed issue [#282](https://github.com/shipfastlabs/pun/issues/282) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+1. 🔒 Closed issue [#1588](https://github.com/laravel/valet/issues/1588) in [laravel/valet](https://github.com/laravel/valet)
+2. 🗣 Commented on [#1588](https://github.com/laravel/valet/issues/1588#issuecomment-7404343625) in [laravel/valet](https://github.com/laravel/valet)
+3. 🚀 Published release [v4.15.0](https://github.com/laravel/valet/releases/tag/v4.15.0) in [laravel/valet](https://github.com/laravel/valet)
+4. 💪 Opened PR [#258](https://github.com/laravel/maestro/pull/258) in [laravel/maestro](https://github.com/laravel/maestro)
+5. 💪 Opened PR [#723](https://github.com/laravel/fortify/pull/723) in [laravel/fortify](https://github.com/laravel/fortify)
 <!--END_SECTION:activity-->
