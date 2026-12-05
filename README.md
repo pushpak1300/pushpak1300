@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1279](https://github.com/laravel/ai/pull/1279#issuecomment-7422073753) in [laravel/ai](https://github.com/laravel/ai)
-2. 🔒 Closed issue [#1271](https://github.com/laravel/ai/issues/1271) in [laravel/ai](https://github.com/laravel/ai)
-3. 🗣 Commented on [#1270](https://github.com/laravel/ai/pull/1270#issuecomment-7422004365) in [laravel/ai](https://github.com/laravel/ai)
-4. 🎉 Merged PR [#1286](https://github.com/laravel/ai/pull/1286) in [laravel/ai](https://github.com/laravel/ai)
-5. 💪 Opened PR [#1286](https://github.com/laravel/ai/pull/1286) in [laravel/ai](https://github.com/laravel/ai)
+1. 🔒 Closed issue [#1116](https://github.com/laravel/boost/issues/1116) in [laravel/boost](https://github.com/laravel/boost)
+2. 🗣 Commented on [#1279](https://github.com/laravel/ai/pull/1279#issuecomment-7422073753) in [laravel/ai](https://github.com/laravel/ai)
+3. 🔒 Closed issue [#1271](https://github.com/laravel/ai/issues/1271) in [laravel/ai](https://github.com/laravel/ai)
+4. 🗣 Commented on [#1270](https://github.com/laravel/ai/pull/1270#issuecomment-7422004365) in [laravel/ai](https://github.com/laravel/ai)
+5. 🎉 Merged PR [#1286](https://github.com/laravel/ai/pull/1286) in [laravel/ai](https://github.com/laravel/ai)
 <!--END_SECTION:activity-->
