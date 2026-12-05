@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#288](https://github.com/shipfastlabs/pun/pull/288#issuecomment-7418523483) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-2. 🎉 Merged PR [#288](https://github.com/shipfastlabs/pun/pull/288) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-3. 🎉 Merged PR [#289](https://github.com/shipfastlabs/pun/pull/289) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-4. 🔒 Closed issue [#284](https://github.com/shipfastlabs/pun/issues/284) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-5. ❌ Closed PR [#258](https://github.com/laravel/maestro/pull/258) in [laravel/maestro](https://github.com/laravel/maestro)
+1. 🗣 Commented on [#1279](https://github.com/laravel/ai/pull/1279#issuecomment-7422073753) in [laravel/ai](https://github.com/laravel/ai)
+2. 🔒 Closed issue [#1271](https://github.com/laravel/ai/issues/1271) in [laravel/ai](https://github.com/laravel/ai)
+3. 🗣 Commented on [#1270](https://github.com/laravel/ai/pull/1270#issuecomment-7422004365) in [laravel/ai](https://github.com/laravel/ai)
+4. 🎉 Merged PR [#1286](https://github.com/laravel/ai/pull/1286) in [laravel/ai](https://github.com/laravel/ai)
+5. 💪 Opened PR [#1286](https://github.com/laravel/ai/pull/1286) in [laravel/ai](https://github.com/laravel/ai)
 <!--END_SECTION:activity-->
