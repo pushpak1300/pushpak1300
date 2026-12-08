@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#726](https://github.com/laravel/fortify/pull/726) in [laravel/fortify](https://github.com/laravel/fortify)
-2. 💪 Opened PR [#1896](https://github.com/laravel/cashier-stripe/pull/1896) in [laravel/cashier-stripe](https://github.com/laravel/cashier-stripe)
-3. 🎉 Merged PR [#722](https://github.com/laravel/fortify/pull/722) in [laravel/fortify](https://github.com/laravel/fortify)
-4. 🎉 Merged PR [#551](https://github.com/laravel/pulse/pull/551) in [laravel/pulse](https://github.com/laravel/pulse)
-5. 🎉 Merged PR [#580](https://github.com/laravel/echo/pull/580) in [laravel/echo](https://github.com/laravel/echo)
+1. 🎉 Merged PR [#1896](https://github.com/laravel/cashier-stripe/pull/1896) in [laravel/cashier-stripe](https://github.com/laravel/cashier-stripe)
+2. 🗣 Commented on [#1268](https://github.com/laravel/ai/pull/1268#issuecomment-7520068111) in [laravel/ai](https://github.com/laravel/ai)
+3. 🎉 Merged PR [#726](https://github.com/laravel/fortify/pull/726) in [laravel/fortify](https://github.com/laravel/fortify)
+4. 🎉 Merged PR [#244](https://github.com/laravel/forge-sdk/pull/244) in [laravel/forge-sdk](https://github.com/laravel/forge-sdk)
+5. 🚀 Published release [v0.1.0](https://github.com/shipfastlabs/grant/releases/tag/v0.1.0) in [shipfastlabs/grant](https://github.com/shipfastlabs/grant)
 <!--END_SECTION:activity-->
