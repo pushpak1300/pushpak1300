@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#10890](https://github.com/livewire/livewire/pull/10890#issuecomment-7483557827) in [livewire/livewire](https://github.com/livewire/livewire)
-2. 💪 Opened PR [#260](https://github.com/laravel/maestro/pull/260) in [laravel/maestro](https://github.com/laravel/maestro)
-3. 🔒 Closed issue [#310](https://github.com/shipfastlabs/pun/issues/310) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-4. 🔒 Closed issue [#309](https://github.com/shipfastlabs/pun/issues/309) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-5. 🔒 Closed issue [#307](https://github.com/shipfastlabs/pun/issues/307) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+1. 💪 Opened PR [#726](https://github.com/laravel/fortify/pull/726) in [laravel/fortify](https://github.com/laravel/fortify)
+2. 💪 Opened PR [#1896](https://github.com/laravel/cashier-stripe/pull/1896) in [laravel/cashier-stripe](https://github.com/laravel/cashier-stripe)
+3. 🎉 Merged PR [#722](https://github.com/laravel/fortify/pull/722) in [laravel/fortify](https://github.com/laravel/fortify)
+4. 🎉 Merged PR [#551](https://github.com/laravel/pulse/pull/551) in [laravel/pulse](https://github.com/laravel/pulse)
+5. 🎉 Merged PR [#580](https://github.com/laravel/echo/pull/580) in [laravel/echo](https://github.com/laravel/echo)
 <!--END_SECTION:activity-->
