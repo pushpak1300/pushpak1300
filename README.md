@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1259](https://github.com/laravel/ai/pull/1259#issuecomment-7520085977) in [laravel/ai](https://github.com/laravel/ai)
-2. 🗣 Commented on [#1290](https://github.com/laravel/ai/pull/1290#issuecomment-7523328351) in [laravel/ai](https://github.com/laravel/ai)
-3. 🔒 Closed issue [#1289](https://github.com/laravel/ai/issues/1289) in [laravel/ai](https://github.com/laravel/ai)
-4. 💪 Opened PR [#3054](https://github.com/carthage-software/mago/pull/3054) in [carthage-software/mago](https://github.com/carthage-software/mago)
-5. 💪 Opened PR [#3053](https://github.com/carthage-software/mago/pull/3053) in [carthage-software/mago](https://github.com/carthage-software/mago)
+1. 💪 Opened PR [#102](https://github.com/laravel/converse/pull/102) in [laravel/converse](https://github.com/laravel/converse)
+2. 💪 Opened PR [#101](https://github.com/laravel/converse/pull/101) in [laravel/converse](https://github.com/laravel/converse)
+3. 🔒 Closed issue [#1277](https://github.com/laravel/ai/issues/1277) in [laravel/ai](https://github.com/laravel/ai)
+4. 💪 Opened PR [#62859](https://github.com/laravel/framework/pull/62859) in [laravel/framework](https://github.com/laravel/framework)
+5. 💪 Opened PR [#62858](https://github.com/laravel/framework/pull/62858) in [laravel/framework](https://github.com/laravel/framework)
 <!--END_SECTION:activity-->
