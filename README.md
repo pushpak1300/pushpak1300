@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1896](https://github.com/laravel/cashier-stripe/pull/1896) in [laravel/cashier-stripe](https://github.com/laravel/cashier-stripe)
-2. 🗣 Commented on [#1268](https://github.com/laravel/ai/pull/1268#issuecomment-7520068111) in [laravel/ai](https://github.com/laravel/ai)
-3. 🎉 Merged PR [#726](https://github.com/laravel/fortify/pull/726) in [laravel/fortify](https://github.com/laravel/fortify)
-4. 🎉 Merged PR [#244](https://github.com/laravel/forge-sdk/pull/244) in [laravel/forge-sdk](https://github.com/laravel/forge-sdk)
-5. 🚀 Published release [v0.1.0](https://github.com/shipfastlabs/grant/releases/tag/v0.1.0) in [shipfastlabs/grant](https://github.com/shipfastlabs/grant)
+1. 🗣 Commented on [#1259](https://github.com/laravel/ai/pull/1259#issuecomment-7520085977) in [laravel/ai](https://github.com/laravel/ai)
+2. 🗣 Commented on [#1290](https://github.com/laravel/ai/pull/1290#issuecomment-7523328351) in [laravel/ai](https://github.com/laravel/ai)
+3. 🔒 Closed issue [#1289](https://github.com/laravel/ai/issues/1289) in [laravel/ai](https://github.com/laravel/ai)
+4. 💪 Opened PR [#3054](https://github.com/carthage-software/mago/pull/3054) in [carthage-software/mago](https://github.com/carthage-software/mago)
+5. 💪 Opened PR [#3053](https://github.com/carthage-software/mago/pull/3053) in [carthage-software/mago](https://github.com/carthage-software/mago)
 <!--END_SECTION:activity-->
