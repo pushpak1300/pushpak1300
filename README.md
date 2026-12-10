@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#102](https://github.com/laravel/converse/pull/102) in [laravel/converse](https://github.com/laravel/converse)
-2. 💪 Opened PR [#101](https://github.com/laravel/converse/pull/101) in [laravel/converse](https://github.com/laravel/converse)
-3. 🔒 Closed issue [#1277](https://github.com/laravel/ai/issues/1277) in [laravel/ai](https://github.com/laravel/ai)
-4. 💪 Opened PR [#62859](https://github.com/laravel/framework/pull/62859) in [laravel/framework](https://github.com/laravel/framework)
-5. 💪 Opened PR [#62858](https://github.com/laravel/framework/pull/62858) in [laravel/framework](https://github.com/laravel/framework)
+1. 🎉 Merged PR [#3053](https://github.com/carthage-software/mago/pull/3053) in [carthage-software/mago](https://github.com/carthage-software/mago)
+2. 🗣 Commented on [#318](https://github.com/shipfastlabs/pun/pull/318#issuecomment-7568774261) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+3. 🎉 Merged PR [#318](https://github.com/shipfastlabs/pun/pull/318) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+4. 🔒 Closed issue [#317](https://github.com/shipfastlabs/pun/issues/317) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+5. 🗣 Commented on [#316](https://github.com/shipfastlabs/pun/pull/316#issuecomment-7563343485) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
 <!--END_SECTION:activity-->
