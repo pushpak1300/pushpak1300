@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3053](https://github.com/carthage-software/mago/pull/3053) in [carthage-software/mago](https://github.com/carthage-software/mago)
-2. 🗣 Commented on [#318](https://github.com/shipfastlabs/pun/pull/318#issuecomment-7568774261) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-3. 🎉 Merged PR [#318](https://github.com/shipfastlabs/pun/pull/318) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-4. 🔒 Closed issue [#317](https://github.com/shipfastlabs/pun/issues/317) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-5. 🗣 Commented on [#316](https://github.com/shipfastlabs/pun/pull/316#issuecomment-7563343485) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+1. 🗣 Commented on [#326](https://github.com/shipfastlabs/pun/pull/326#issuecomment-7598015902) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+2. 🔒 Closed issue [#325](https://github.com/shipfastlabs/pun/issues/325) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+3. 🎉 Merged PR [#326](https://github.com/shipfastlabs/pun/pull/326) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+4. 💪 Opened PR [#11526](https://github.com/laravel/docs/pull/11526) in [laravel/docs](https://github.com/laravel/docs)
+5. 🚀 Published release [v1.4.0](https://github.com/laravel/mcp/releases/tag/v1.4.0) in [laravel/mcp](https://github.com/laravel/mcp)
 <!--END_SECTION:activity-->
