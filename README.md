@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#332](https://github.com/shipfastlabs/pun/issues/332) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-2. 🔒 Closed issue [#331](https://github.com/shipfastlabs/pun/issues/331) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-3. 🗣 Commented on [#72](https://github.com/shipfastlabs/pun/pull/72#issuecomment-7659053829) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-4. 🗣 Commented on [#71](https://github.com/shipfastlabs/pun/pull/71#issuecomment-7659053451) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-5. 🎉 Merged PR [#71](https://github.com/shipfastlabs/pun/pull/71) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+1. ℹ️ Labeled PR [#432](https://github.com/laravel/mcp/pull/432) in [laravel/mcp](https://github.com/laravel/mcp)
+2. ℹ️ Labeled PR [#444](https://github.com/laravel/mcp/pull/444) in [laravel/mcp](https://github.com/laravel/mcp)
+3. 🗣 Commented on [#1292](https://github.com/laravel/ai/pull/1292#issuecomment-7677413849) in [laravel/ai](https://github.com/laravel/ai)
+4. 💪 Opened PR [#1973](https://github.com/laravel/passport/pull/1973) in [laravel/passport](https://github.com/laravel/passport)
+5. 💪 Opened PR [#62933](https://github.com/laravel/framework/pull/62933) in [laravel/framework](https://github.com/laravel/framework)
 <!--END_SECTION:activity-->
