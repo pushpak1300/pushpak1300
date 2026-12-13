@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#21](https://github.com/shipfastlabs/toolkit/pull/21) in [shipfastlabs/toolkit](https://github.com/shipfastlabs/toolkit)
-2. 💪 Opened PR [#12](https://github.com/shipfastlabs/modern-livewire-starter-kit-auth/pull/12) in [shipfastlabs/modern-livewire-starter-kit-auth](https://github.com/shipfastlabs/modern-livewire-starter-kit-auth)
-3. 💪 Opened PR [#8](https://github.com/shipfastlabs/bashbox/pull/8) in [shipfastlabs/bashbox](https://github.com/shipfastlabs/bashbox)
-4. 💪 Opened PR [#8](https://github.com/shipfastlabs/grant/pull/8) in [shipfastlabs/grant](https://github.com/shipfastlabs/grant)
-5. 💪 Opened PR [#27](https://github.com/shipfastlabs/modern-vue-starter-kit-auth/pull/27) in [shipfastlabs/modern-vue-starter-kit-auth](https://github.com/shipfastlabs/modern-vue-starter-kit-auth)
+1. 🔒 Closed issue [#332](https://github.com/shipfastlabs/pun/issues/332) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+2. 🔒 Closed issue [#331](https://github.com/shipfastlabs/pun/issues/331) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+3. 🗣 Commented on [#72](https://github.com/shipfastlabs/pun/pull/72#issuecomment-7659053829) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+4. 🗣 Commented on [#71](https://github.com/shipfastlabs/pun/pull/71#issuecomment-7659053451) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+5. 🎉 Merged PR [#71](https://github.com/shipfastlabs/pun/pull/71) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
 <!--END_SECTION:activity-->
