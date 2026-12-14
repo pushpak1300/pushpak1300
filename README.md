@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#432](https://github.com/laravel/mcp/pull/432) in [laravel/mcp](https://github.com/laravel/mcp)
-2. ℹ️ Labeled PR [#444](https://github.com/laravel/mcp/pull/444) in [laravel/mcp](https://github.com/laravel/mcp)
-3. 🗣 Commented on [#1292](https://github.com/laravel/ai/pull/1292#issuecomment-7677413849) in [laravel/ai](https://github.com/laravel/ai)
-4. 💪 Opened PR [#1973](https://github.com/laravel/passport/pull/1973) in [laravel/passport](https://github.com/laravel/passport)
-5. 💪 Opened PR [#62933](https://github.com/laravel/framework/pull/62933) in [laravel/framework](https://github.com/laravel/framework)
+1. 🔒 Closed issue [#440](https://github.com/laravel/mcp/issues/440) in [laravel/mcp](https://github.com/laravel/mcp)
+2. 🗣 Commented on [#905](https://github.com/laravel/boost/pull/905#issuecomment-7700227770) in [laravel/boost](https://github.com/laravel/boost)
+3. ❌ Closed PR [#905](https://github.com/laravel/boost/pull/905) in [laravel/boost](https://github.com/laravel/boost)
+4. 🗣 Commented on [#1087](https://github.com/laravel/boost/pull/1087#issuecomment-7700217471) in [laravel/boost](https://github.com/laravel/boost)
+5. ❌ Closed PR [#1087](https://github.com/laravel/boost/pull/1087) in [laravel/boost](https://github.com/laravel/boost)
 <!--END_SECTION:activity-->
