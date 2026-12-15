@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#440](https://github.com/laravel/mcp/issues/440) in [laravel/mcp](https://github.com/laravel/mcp)
-2. 🗣 Commented on [#905](https://github.com/laravel/boost/pull/905#issuecomment-7700227770) in [laravel/boost](https://github.com/laravel/boost)
-3. ❌ Closed PR [#905](https://github.com/laravel/boost/pull/905) in [laravel/boost](https://github.com/laravel/boost)
-4. 🗣 Commented on [#1087](https://github.com/laravel/boost/pull/1087#issuecomment-7700217471) in [laravel/boost](https://github.com/laravel/boost)
-5. ❌ Closed PR [#1087](https://github.com/laravel/boost/pull/1087) in [laravel/boost](https://github.com/laravel/boost)
+1. ℹ️ Labeled issue [#445](https://github.com/laravel/mcp/issues/445) in [laravel/mcp](https://github.com/laravel/mcp)
+2. 🗣 Commented on [#422](https://github.com/laravel/mcp/issues/422#issuecomment-7724665166) in [laravel/mcp](https://github.com/laravel/mcp)
+3. 🔒 Closed issue [#417](https://github.com/laravel/mcp/issues/417) in [laravel/mcp](https://github.com/laravel/mcp)
+4. 🗣 Commented on [#417](https://github.com/laravel/mcp/issues/417#issuecomment-7724632473) in [laravel/mcp](https://github.com/laravel/mcp)
+5. 🗣 Commented on [#286](https://github.com/shipfastlabs/pun/issues/286#issuecomment-7710654837) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
 <!--END_SECTION:activity-->
