@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Reopened PR [#354](https://github.com/shipfastlabs/pun/pull/354) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-2. ❌ Closed PR [#354](https://github.com/shipfastlabs/pun/pull/354) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-3. 💪 Opened PR [#1620](https://github.com/laravel/jetstream/pull/1620) in [laravel/jetstream](https://github.com/laravel/jetstream)
-4. 💪 Opened PR [#1619](https://github.com/laravel/jetstream/pull/1619) in [laravel/jetstream](https://github.com/laravel/jetstream)
-5. 🗣 Commented on [#351](https://github.com/shipfastlabs/pun/pull/351#issuecomment-7807650018) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+1. 🗣 Commented on [#357](https://github.com/shipfastlabs/pun/pull/357#issuecomment-7818270018) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+2. 🗣 Commented on [#356](https://github.com/shipfastlabs/pun/pull/356#issuecomment-7818269019) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+3. 🗣 Commented on [#355](https://github.com/shipfastlabs/pun/pull/355#issuecomment-7818267995) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+4. 🗣 Commented on [#354](https://github.com/shipfastlabs/pun/pull/354#issuecomment-7818266755) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+5. ❌ Closed PR [#70](https://github.com/shipfastlabs/pun/pull/70) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
 <!--END_SECTION:activity-->
