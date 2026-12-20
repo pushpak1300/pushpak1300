@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#1126](https://github.com/laravel/boost/pull/1126) in [laravel/boost](https://github.com/laravel/boost)
-2. ℹ️ Labeled PR [#729](https://github.com/laravel/fortify/pull/729) in [laravel/fortify](https://github.com/laravel/fortify)
-3. ℹ️ Labeled PR [#105](https://github.com/laravel/converse/pull/105) in [laravel/converse](https://github.com/laravel/converse)
-4. ℹ️ Labeled PR [#449](https://github.com/laravel/mcp/pull/449) in [laravel/mcp](https://github.com/laravel/mcp)
-5. 💪 Opened PR [#11547](https://github.com/laravel/docs/pull/11547) in [laravel/docs](https://github.com/laravel/docs)
+1. ℹ️ Labeled PR [#1127](https://github.com/laravel/boost/pull/1127) in [laravel/boost](https://github.com/laravel/boost)
+2. ℹ️ Labeled PR [#1128](https://github.com/laravel/boost/pull/1128) in [laravel/boost](https://github.com/laravel/boost)
+3. ℹ️ Labeled PR [#1126](https://github.com/laravel/boost/pull/1126) in [laravel/boost](https://github.com/laravel/boost)
+4. ℹ️ Labeled PR [#729](https://github.com/laravel/fortify/pull/729) in [laravel/fortify](https://github.com/laravel/fortify)
+5. ℹ️ Labeled PR [#105](https://github.com/laravel/converse/pull/105) in [laravel/converse](https://github.com/laravel/converse)
 <!--END_SECTION:activity-->
