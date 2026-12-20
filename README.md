@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#449](https://github.com/laravel/mcp/pull/449) in [laravel/mcp](https://github.com/laravel/mcp)
-2. 💪 Opened PR [#11547](https://github.com/laravel/docs/pull/11547) in [laravel/docs](https://github.com/laravel/docs)
-3. 🗣 Commented on [#947](https://github.com/laravel/ai/pull/947#issuecomment-7859241628) in [laravel/ai](https://github.com/laravel/ai)
-4. ℹ️ Labeled PR [#1310](https://github.com/laravel/ai/pull/1310) in [laravel/ai](https://github.com/laravel/ai)
-5. ❌ Closed PR [#365](https://github.com/shipfastlabs/pun/pull/365) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+1. ℹ️ Labeled PR [#1126](https://github.com/laravel/boost/pull/1126) in [laravel/boost](https://github.com/laravel/boost)
+2. ℹ️ Labeled PR [#729](https://github.com/laravel/fortify/pull/729) in [laravel/fortify](https://github.com/laravel/fortify)
+3. ℹ️ Labeled PR [#105](https://github.com/laravel/converse/pull/105) in [laravel/converse](https://github.com/laravel/converse)
+4. ℹ️ Labeled PR [#449](https://github.com/laravel/mcp/pull/449) in [laravel/mcp](https://github.com/laravel/mcp)
+5. 💪 Opened PR [#11547](https://github.com/laravel/docs/pull/11547) in [laravel/docs](https://github.com/laravel/docs)
 <!--END_SECTION:activity-->
