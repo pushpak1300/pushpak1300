@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#1312](https://github.com/laravel/ai/pull/1312) in [laravel/ai](https://github.com/laravel/ai)
-2. 🎉 Merged PR [#6](https://github.com/laravel/later/pull/6) in [laravel/later](https://github.com/laravel/later)
-3. 🎉 Merged PR [#11547](https://github.com/laravel/docs/pull/11547) in [laravel/docs](https://github.com/laravel/docs)
-4. 🎉 Merged PR [#63068](https://github.com/laravel/framework/pull/63068) in [laravel/framework](https://github.com/laravel/framework)
-5. 🎉 Merged PR [#63069](https://github.com/laravel/framework/pull/63069) in [laravel/framework](https://github.com/laravel/framework)
+1. 🔒 Closed issue [#362](https://github.com/shipfastlabs/pun/issues/362) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+2. 🗣 Commented on [#369](https://github.com/shipfastlabs/pun/pull/369#issuecomment-7924912512) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+3. 🔒 Closed issue [#368](https://github.com/shipfastlabs/pun/issues/368) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+4. 🎉 Merged PR [#369](https://github.com/shipfastlabs/pun/pull/369) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+5. ℹ️ Labeled PR [#1129](https://github.com/laravel/boost/pull/1129) in [laravel/boost](https://github.com/laravel/boost)
 <!--END_SECTION:activity-->
