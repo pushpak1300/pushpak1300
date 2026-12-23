@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#345](https://github.com/shipfastlabs/pun/issues/345) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-2. 🔒 Closed issue [#348](https://github.com/shipfastlabs/pun/issues/348) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-3. 🗣 Commented on [#348](https://github.com/shipfastlabs/pun/issues/348#issuecomment-7981756910) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-4. 🗣 Commented on [#345](https://github.com/shipfastlabs/pun/issues/345#issuecomment-7981755473) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-5. 🔒 Closed issue [#286](https://github.com/shipfastlabs/pun/issues/286) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+1. 🔒 Closed issue [#452](https://github.com/laravel/mcp/issues/452) in [laravel/mcp](https://github.com/laravel/mcp)
+2. ❌ Closed PR [#1315](https://github.com/laravel/ai/pull/1315) in [laravel/ai](https://github.com/laravel/ai)
+3. 🗣 Commented on [#1315](https://github.com/laravel/ai/pull/1315#issuecomment-7992110670) in [laravel/ai](https://github.com/laravel/ai)
+4. ℹ️ Labeled PR [#453](https://github.com/laravel/mcp/pull/453) in [laravel/mcp](https://github.com/laravel/mcp)
+5. 🎉 Merged PR [#1317](https://github.com/laravel/ai/pull/1317) in [laravel/ai](https://github.com/laravel/ai)
 <!--END_SECTION:activity-->
