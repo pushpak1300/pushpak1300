@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#384](https://github.com/shipfastlabs/pun/pull/384#issuecomment-8035028459) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-2. 🗣 Commented on [#383](https://github.com/shipfastlabs/pun/pull/383#issuecomment-8035027646) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-3. 💪 Opened PR [#1502](https://github.com/laravel/rust-framework/pull/1502) in [laravel/rust-framework](https://github.com/laravel/rust-framework)
-4. 💪 Opened PR [#1495](https://github.com/laravel/rust-framework/pull/1495) in [laravel/rust-framework](https://github.com/laravel/rust-framework)
-5. ℹ️ Labeled PR [#1131](https://github.com/laravel/boost/pull/1131) in [laravel/boost](https://github.com/laravel/boost)
+1. 🗣 Commented on [#385](https://github.com/shipfastlabs/pun/pull/385#issuecomment-8044690872) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+2. 🗣 Commented on [#383](https://github.com/shipfastlabs/pun/pull/383#issuecomment-8044690176) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+3. ℹ️ Reopened PR [#1502](https://github.com/laravel/rust-framework/pull/1502) in [laravel/rust-framework](https://github.com/laravel/rust-framework)
+4. 🎉 Merged PR [#1495](https://github.com/laravel/rust-framework/pull/1495) in [laravel/rust-framework](https://github.com/laravel/rust-framework)
+5. ℹ️ Labeled PR [#1323](https://github.com/laravel/ai/pull/1323) in [laravel/ai](https://github.com/laravel/ai)
 <!--END_SECTION:activity-->
