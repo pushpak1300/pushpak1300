@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#385](https://github.com/shipfastlabs/pun/pull/385) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-2. 🔒 Closed issue [#387](https://github.com/shipfastlabs/pun/issues/387) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-3. 🗣 Commented on [#385](https://github.com/shipfastlabs/pun/pull/385#issuecomment-8044690872) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-4. 🗣 Commented on [#383](https://github.com/shipfastlabs/pun/pull/383#issuecomment-8044690176) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-5. ℹ️ Reopened PR [#1502](https://github.com/laravel/rust-framework/pull/1502) in [laravel/rust-framework](https://github.com/laravel/rust-framework)
+1. ℹ️ Reopened PR [#1502](https://github.com/laravel/rust-framework/pull/1502) in [laravel/rust-framework](https://github.com/laravel/rust-framework)
+2. ❌ Closed PR [#1502](https://github.com/laravel/rust-framework/pull/1502) in [laravel/rust-framework](https://github.com/laravel/rust-framework)
+3. 🔒 Closed issue [#388](https://github.com/shipfastlabs/pun/issues/388) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+4. 🎉 Merged PR [#385](https://github.com/shipfastlabs/pun/pull/385) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+5. 🔒 Closed issue [#387](https://github.com/shipfastlabs/pun/issues/387) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
 <!--END_SECTION:activity-->
