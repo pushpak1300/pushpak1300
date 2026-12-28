@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#453](https://github.com/shipfastlabs/pun/pull/453#issuecomment-8129997699) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-2. 🗣 Commented on [#452](https://github.com/shipfastlabs/pun/pull/452#issuecomment-8129997315) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-3. 🗣 Commented on [#451](https://github.com/shipfastlabs/pun/pull/451#issuecomment-8129996896) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-4. 🗣 Commented on [#449](https://github.com/shipfastlabs/pun/pull/449#issuecomment-8129996392) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-5. 🔒 Closed issue [#445](https://github.com/shipfastlabs/pun/issues/445) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+1. 🗣 Commented on [#458](https://github.com/shipfastlabs/pun/issues/458#issuecomment-8133390681) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+2. 🗣 Commented on [#461](https://github.com/shipfastlabs/pun/pull/461#issuecomment-8133390177) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+3. 🗣 Commented on [#460](https://github.com/shipfastlabs/pun/pull/460#issuecomment-8133389685) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+4. 🔒 Closed issue [#423](https://github.com/shipfastlabs/pun/issues/423) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+5. 🔒 Closed issue [#437](https://github.com/shipfastlabs/pun/issues/437) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
 <!--END_SECTION:activity-->
