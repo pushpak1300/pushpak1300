@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#485](https://github.com/shipfastlabs/pun/issues/485) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-2. 🎉 Merged PR [#486](https://github.com/shipfastlabs/pun/pull/486) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-3. 🔒 Closed issue [#483](https://github.com/shipfastlabs/pun/issues/483) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-4. 🔒 Closed issue [#386](https://github.com/shipfastlabs/pun/issues/386) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-5. 🎉 Merged PR [#393](https://github.com/shipfastlabs/pun/pull/393) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+1. ℹ️ Labeled PR [#1328](https://github.com/laravel/ai/pull/1328) in [laravel/ai](https://github.com/laravel/ai)
+2. ℹ️ Labeled PR [#150](https://github.com/laravel/forge-cli/pull/150) in [laravel/forge-cli](https://github.com/laravel/forge-cli)
+3. ℹ️ Labeled PR [#177](https://github.com/laravel/forge-cli/pull/177) in [laravel/forge-cli](https://github.com/laravel/forge-cli)
+4. ℹ️ Labeled PR [#172](https://github.com/laravel/forge-cli/pull/172) in [laravel/forge-cli](https://github.com/laravel/forge-cli)
+5. ℹ️ Labeled PR [#181](https://github.com/laravel/forge-cli/pull/181) in [laravel/forge-cli](https://github.com/laravel/forge-cli)
 <!--END_SECTION:activity-->
