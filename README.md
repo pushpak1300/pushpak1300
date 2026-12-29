@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#1328](https://github.com/laravel/ai/pull/1328) in [laravel/ai](https://github.com/laravel/ai)
-2. ℹ️ Labeled PR [#150](https://github.com/laravel/forge-cli/pull/150) in [laravel/forge-cli](https://github.com/laravel/forge-cli)
-3. ℹ️ Labeled PR [#177](https://github.com/laravel/forge-cli/pull/177) in [laravel/forge-cli](https://github.com/laravel/forge-cli)
-4. ℹ️ Labeled PR [#172](https://github.com/laravel/forge-cli/pull/172) in [laravel/forge-cli](https://github.com/laravel/forge-cli)
-5. ℹ️ Labeled PR [#181](https://github.com/laravel/forge-cli/pull/181) in [laravel/forge-cli](https://github.com/laravel/forge-cli)
+1. ℹ️ Labeled PR [#1330](https://github.com/laravel/ai/pull/1330) in [laravel/ai](https://github.com/laravel/ai)
+2. ℹ️ Labeled PR [#1329](https://github.com/laravel/ai/pull/1329) in [laravel/ai](https://github.com/laravel/ai)
+3. ℹ️ Labeled PR [#1328](https://github.com/laravel/ai/pull/1328) in [laravel/ai](https://github.com/laravel/ai)
+4. ℹ️ Labeled PR [#150](https://github.com/laravel/forge-cli/pull/150) in [laravel/forge-cli](https://github.com/laravel/forge-cli)
+5. ℹ️ Labeled PR [#177](https://github.com/laravel/forge-cli/pull/177) in [laravel/forge-cli](https://github.com/laravel/forge-cli)
 <!--END_SECTION:activity-->
