@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#1330](https://github.com/laravel/ai/pull/1330) in [laravel/ai](https://github.com/laravel/ai)
-2. ℹ️ Labeled PR [#1329](https://github.com/laravel/ai/pull/1329) in [laravel/ai](https://github.com/laravel/ai)
-3. ℹ️ Labeled PR [#1328](https://github.com/laravel/ai/pull/1328) in [laravel/ai](https://github.com/laravel/ai)
-4. ℹ️ Labeled PR [#150](https://github.com/laravel/forge-cli/pull/150) in [laravel/forge-cli](https://github.com/laravel/forge-cli)
-5. ℹ️ Labeled PR [#177](https://github.com/laravel/forge-cli/pull/177) in [laravel/forge-cli](https://github.com/laravel/forge-cli)
+1. 🗣 Commented on [#541](https://github.com/shipfastlabs/pun/pull/541#issuecomment-8230820278) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+2. 🔒 Closed issue [#540](https://github.com/shipfastlabs/pun/issues/540) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+3. 🎉 Merged PR [#541](https://github.com/shipfastlabs/pun/pull/541) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+4. 🔒 Closed issue [#536](https://github.com/shipfastlabs/pun/issues/536) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+5. ℹ️ Labeled PR [#1331](https://github.com/laravel/ai/pull/1331) in [laravel/ai](https://github.com/laravel/ai)
 <!--END_SECTION:activity-->
