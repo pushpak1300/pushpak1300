@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#541](https://github.com/shipfastlabs/pun/pull/541#issuecomment-8230820278) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-2. 🔒 Closed issue [#540](https://github.com/shipfastlabs/pun/issues/540) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-3. 🎉 Merged PR [#541](https://github.com/shipfastlabs/pun/pull/541) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-4. 🔒 Closed issue [#536](https://github.com/shipfastlabs/pun/issues/536) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
-5. ℹ️ Labeled PR [#1331](https://github.com/laravel/ai/pull/1331) in [laravel/ai](https://github.com/laravel/ai)
+1. 🚀 Published release [v2.0.6](https://github.com/laravel/agent-detector/releases/tag/v2.0.6) in [laravel/agent-detector](https://github.com/laravel/agent-detector)
+2. 🔒 Closed issue [#543](https://github.com/shipfastlabs/pun/issues/543) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+3. 🗣 Commented on [#543](https://github.com/shipfastlabs/pun/issues/543#issuecomment-8234891624) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+4. 🗣 Commented on [#548](https://github.com/shipfastlabs/pun/pull/548#issuecomment-8234890911) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
+5. 🗣 Commented on [#545](https://github.com/shipfastlabs/pun/pull/545#issuecomment-8234889944) in [shipfastlabs/pun](https://github.com/shipfastlabs/pun)
 <!--END_SECTION:activity-->
