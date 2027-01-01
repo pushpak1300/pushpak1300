@@ -37,9 +37,9 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#284](https://github.com/laravel/maestro/pull/284) in [laravel/maestro](https://github.com/laravel/maestro)
-2. 🚀 Published release [v2.11.3](https://github.com/laravel/boost/releases/tag/v2.11.3) in [laravel/boost](https://github.com/laravel/boost)
-3. 🎉 Merged PR [#1138](https://github.com/laravel/boost/pull/1138) in [laravel/boost](https://github.com/laravel/boost)
-4. 💪 Opened PR [#1138](https://github.com/laravel/boost/pull/1138) in [laravel/boost](https://github.com/laravel/boost)
-5. 💪 Opened PR [#11562](https://github.com/laravel/docs/pull/11562) in [laravel/docs](https://github.com/laravel/docs)
+1. ℹ️ Labeled PR [#458](https://github.com/laravel/mcp/pull/458) in [laravel/mcp](https://github.com/laravel/mcp)
+2. ℹ️ Labeled PR [#284](https://github.com/laravel/maestro/pull/284) in [laravel/maestro](https://github.com/laravel/maestro)
+3. 🚀 Published release [v2.11.3](https://github.com/laravel/boost/releases/tag/v2.11.3) in [laravel/boost](https://github.com/laravel/boost)
+4. 🎉 Merged PR [#1138](https://github.com/laravel/boost/pull/1138) in [laravel/boost](https://github.com/laravel/boost)
+5. 💪 Opened PR [#1138](https://github.com/laravel/boost/pull/1138) in [laravel/boost](https://github.com/laravel/boost)
 <!--END_SECTION:activity-->
